@@ -25,9 +25,12 @@
 
 ---
 
-### 📊 GitHub Stats
+### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=muhamadzahier&show_icons=true&theme=tokyonight&hide_border=true" alt="Zahier's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhamadzahier&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com?user=muhamadzahier&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=muhamadzahier&color=2f81f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+</p>
