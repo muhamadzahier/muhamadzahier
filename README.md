@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Muhamad+Zahier!+%F0%9F%91%8B;Electronic+Engineering+Undergrad+%40+UniMAP;Embedded+C+%7C+Digital+Electronics+%7C+Robotics;Building+Software+%26+Hardware+Solutions" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=757575&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Muhamad+Zahier!+%F0%9F%91%8B;Electronic+Engineering+Undergrad+%40+UniMAP;Embedded+C+%7C+Digital+Electronics+%7C+Robotics;Building+Software+%26+Hardware+Solutions" alt="Typing SVG" />
 </div>
 
 ### 🚀 About Me
@@ -28,9 +28,9 @@
 ### 📊 GitHub Activity & Stats
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=muhamadzahier&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=muhamadzahier&background=757575&border=757575&stroke=E0E0E0&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F5F5F5&sideLabels=F5F5F5&dates=E0E0E0" alt="GitHub Streak" />
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhamadzahier&color=2f81f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=muhamadzahier&color=757575&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
