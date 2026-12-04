@@ -1,133 +1,135 @@
 <svg width="900" height="220" viewBox="0 0 900 220" xmlns="http://www.w3.org/2000/svg">
   <style>
-    .pulse-left {
-      stroke-dasharray: 28 260;
-      animation: flowLeft 4s linear infinite;
+    .cloud-back {
+      animation: driftRight 34s linear infinite;
     }
-    .pulse-right {
-      stroke-dasharray: 28 260;
-      animation: flowRight 4.6s linear infinite;
+    .cloud-mid {
+      animation: driftLeft 24s linear infinite;
     }
-    .pwm-wave {
-      stroke-dasharray: 150 750;
-      animation: flowPwm 5.5s linear infinite;
-    }
-    .mist-back {
-      animation: driftRight 22s linear infinite;
-    }
-    .mist-front {
-      animation: driftLeft 16s linear infinite;
-    }
-    .led-blink {
-      animation: blink 1.8s ease-in-out infinite;
-    }
-    @keyframes flowLeft {
-      from { stroke-dashoffset: 288; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes flowRight {
-      from { stroke-dashoffset: 288; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes flowPwm {
-      from { stroke-dashoffset: 900; }
-      to { stroke-dashoffset: 0; }
+    .cloud-front {
+      animation: driftRight 18s linear infinite;
     }
     @keyframes driftRight {
-      from { transform: translateX(-350px); }
-      to { transform: translateX(1050px); }
+      from { transform: translateX(-420px); }
+      to { transform: translateX(1020px); }
     }
     @keyframes driftLeft {
-      from { transform: translateX(1000px); }
-      to { transform: translateX(-450px); }
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.2; }
+      from { transform: translateX(980px); }
+      to { transform: translateX(-460px); }
     }
   </style>
 
   <defs>
-    <linearGradient id="mtnBack" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2A2A2E" />
+    
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E0E10" />
+      <stop offset="55%" stop-color="#141615" />
+      <stop offset="100%" stop-color="#1E271C" />
+    </linearGradient>
+
+    
+    <radialGradient id="moonGlow" cx="72%" cy="32%" r="42%">
+      <stop offset="0%" stop-color="#8FDE5E" stop-opacity="0.16" />
+      <stop offset="45%" stop-color="#FFFFED" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    </radialGradient>
+
+    
+    <linearGradient id="mtnFar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#282B28" />
       <stop offset="100%" stop-color="#111111" />
     </linearGradient>
     <linearGradient id="mtnMid" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#39383D" />
+      <stop offset="0%" stop-color="#383A3B" />
+      <stop offset="75%" stop-color="#1A1B1C" />
       <stop offset="100%" stop-color="#111111" />
+    </linearGradient>
+    <linearGradient id="mtnLit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6B7369" />
+      <stop offset="55%" stop-color="#3B3D3E" />
+      <stop offset="100%" stop-color="#18191A" />
     </linearGradient>
     <linearGradient id="mtnFront" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#525259" />
-      <stop offset="100%" stop-color="#111111" />
+      <stop offset="0%" stop-color="#202122" />
+      <stop offset="100%" stop-color="#0E0E10" />
     </linearGradient>
-    <linearGradient id="hazeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+
+    
+    <linearGradient id="mistSoft" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFED" stop-opacity="0" />
-      <stop offset="50%" stop-color="#FFFFED" stop-opacity="0.14" />
+      <stop offset="35%" stop-color="#FFFFED" stop-opacity="0.11" />
+      <stop offset="65%" stop-color="#FFFFED" stop-opacity="0.14" />
       <stop offset="100%" stop-color="#FFFFED" stop-opacity="0" />
     </linearGradient>
-    <linearGradient id="greenGlow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#8FDE5E" stop-opacity="0.14" />
-      <stop offset="100%" stop-color="#111111" stop-opacity="0" />
+    <linearGradient id="mistGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8FDE5E" stop-opacity="0" />
+      <stop offset="40%" stop-color="#FFFFED" stop-opacity="0.14" />
+      <stop offset="70%" stop-color="#8FDE5E" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#8FDE5E" stop-opacity="0" />
+    </linearGradient>
+
+    
+    <linearGradient id="groundMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111111" stop-opacity="0" />
+      <stop offset="100%" stop-color="#111111" stop-opacity="0.92" />
     </linearGradient>
   </defs>
 
   
-  <rect width="900" height="220" rx="8" fill="#111111" />
+  <rect width="900" height="220" rx="8" fill="url(#sky)" />
+  <rect width="900" height="220" rx="8" fill="url(#moonGlow)" />
 
   
-  <rect x="0" y="130" width="900" height="90" fill="url(#greenGlow)" />
-
-  
-  <g stroke="#2B2B30" stroke-width="1.5" fill="none">
-    <path d="M 0 50 H 70 L 95 75 H 165" />
-    <path d="M 0 85 H 45 L 70 110 H 125" />
-    <circle cx="165" cy="75" r="3" fill="#111111" stroke="#626262" />
-    <circle cx="125" cy="110" r="3" fill="#111111" stroke="#626262" />
+  <g fill="#FFFFED">
+    <circle cx="95" cy="36" r="1" opacity="0.5" />
+    <circle cx="178" cy="24" r="1.2" opacity="0.35" />
+    <circle cx="290" cy="42" r="0.9" opacity="0.4" />
+    <circle cx="412" cy="28" r="1.1" opacity="0.45" />
+    <circle cx="545" cy="34" r="1" opacity="0.3" />
+    <circle cx="760" cy="30" r="1.1" opacity="0.5" />
+    <circle cx="835" cy="48" r="0.9" opacity="0.35" />
   </g>
-  <path class="pulse-left" d="M 0 50 H 70 L 95 75 H 165" fill="none" stroke="#8FDE5E" stroke-width="2" />
+  <circle cx="648" cy="64" r="18" fill="#FFFFED" opacity="0.09" />
+  <circle cx="648" cy="64" r="11" fill="#FFFFED" opacity="0.16" />
 
   
-  <g stroke="#2B2B30" stroke-width="1.5" fill="none">
-    <path d="M 900 45 H 825 L 800 70 H 730" />
-    <path d="M 900 80 H 850 L 825 105 H 770" />
-    <circle cx="730" cy="70" r="3" fill="#111111" stroke="#626262" />
-    <circle cx="770" cy="105" r="3" fill="#111111" stroke="#626262" />
-  </g>
-  <path class="pulse-right" d="M 900 45 H 825 L 800 70 H 730" fill="none" stroke="#8FDE5E" stroke-width="2" />
+  <polygon points="0,220 0,148 58,122 115,138 182,96 245,126 318,86 385,122 462,74 532,118 610,82 688,124 762,78 838,116 900,98 900,220" fill="url(#mtnFar)" />
 
   
-  <polygon points="0,220 0,155 110,95 215,145 340,75 465,135 590,80 720,140 830,90 900,130 900,220" fill="url(#mtnBack)" />
-
-  
-  <ellipse class="mist-back" cx="220" cy="135" rx="280" ry="22" fill="url(#hazeGrad)" />
-
-  
-  <polygon points="0,220 0,175 150,115 280,170 430,100 570,165 710,110 850,165 900,145 900,220" fill="url(#mtnMid)" />
-
-  
-  <path class="pwm-wave" d="M 0 158 H 60 V 142 H 95 V 158 H 140 V 142 H 165 V 158 H 230 V 136 H 260 V 158 H 310 V 146 H 355 V 158 H 410 V 132 H 445 V 158 H 505 V 144 H 545 V 158 H 610 V 138 H 640 V 158 H 705 V 146 H 740 V 158 H 815 V 140 H 845 V 158 H 900" fill="none" stroke="#8FDE5E" stroke-width="1.8" opacity="0.9" />
-
-  
-  <polygon points="0,220 90,150 220,210 380,140 530,205 680,148 820,205 900,175 900,220" fill="url(#mtnFront)" />
-
-  
-  <ellipse class="mist-front" cx="180" cy="175" rx="320" ry="26" fill="url(#hazeGrad)" />
-
-  
-  <g stroke="#8FDE5E" stroke-width="1.5" fill="none" opacity="0.75">
-    <path d="M 16 28 V 16 H 28" />
-    <path d="M 884 28 V 16 H 872" />
-    <path d="M 16 192 V 204 H 28" />
-    <path d="M 884 192 V 204 H 872" />
+  <g class="cloud-back">
+    <ellipse cx="200" cy="118" rx="240" ry="18" fill="url(#mistSoft)" />
+    <ellipse cx="320" cy="130" rx="200" ry="14" fill="url(#mistGreen)" />
   </g>
 
   
-  <text x="34" y="28" fill="#8FDE5E" font-family="monospace" font-size="11" letter-spacing="1.5">SYS ONLINE</text>
-  <text x="866" y="28" text-anchor="end" fill="#757575" font-family="monospace" font-size="11" letter-spacing="1">CH1 3.3V CLK 168MHz</text>
+  <polygon points="0,220 0,168 85,112 155,148 242,84 322,138 418,54 510,128 595,72 682,136 778,88 858,132 900,118 900,220" fill="url(#mtnMid)" />
 
   
-  <rect class="led-blink" x="114" y="20" width="6" height="6" fill="#8FDE5E" />
+  <polygon points="242,84 268,118 252,148 225,122" fill="url(#mtnLit)" opacity="0.55" />
+  <polygon points="418,54 456,108 432,155 404,116 422,92" fill="url(#mtnLit)" opacity="0.72" />
+  <polygon points="595,72 628,118 606,156 584,120" fill="url(#mtnLit)" opacity="0.68" />
+  <polygon points="778,88 812,126 792,160 768,126" fill="url(#mtnLit)" opacity="0.55" />
 
   
-  <rect x="0.5" y="0.5" width="899" height="219" rx="8" fill="none" stroke="#2A2A2E" stroke-width="1" />
+  <polyline points="418,54 456,108" fill="none" stroke="#8FDE5E" stroke-width="0.9" opacity="0.35" />
+  <polyline points="595,72 628,118" fill="none" stroke="#8FDE5E" stroke-width="0.9" opacity="0.35" />
+
+  
+  <g class="cloud-mid">
+    <ellipse cx="180" cy="152" rx="270" ry="22" fill="url(#mistGreen)" />
+    <ellipse cx="310" cy="166" rx="220" ry="18" fill="url(#mistSoft)" />
+  </g>
+
+  
+  <polygon points="0,220 0,178 68,144 148,186 235,152 330,196 445,162 555,198 675,150 785,188 860,158 900,174 900,220" fill="url(#mtnFront)" />
+
+  
+  <g class="cloud-front">
+    <ellipse cx="220" cy="188" rx="290" ry="22" fill="url(#mistSoft)" />
+    <ellipse cx="420" cy="198" rx="240" ry="16" fill="url(#mistGreen)" />
+  </g>
+
+  
+  <rect x="0" y="175" width="900" height="45" fill="url(#groundMist)" />
+  <rect x="0.5" y="0.5" width="899" height="219" rx="8" fill="none" stroke="#252726" stroke-width="1" />
 </svg>
