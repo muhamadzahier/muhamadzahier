@@ -2,7 +2,9 @@
 
 <br />
 
-**Assalammualaikum, Hi, I'm Muhamad Zahier**  
+**Assalammualaikum,**
+
+**Nice to meet you. I am Zahier.**  
 **はじめまして。わたしはザヒエルです。**
 
 I build and experiment with hardware, embedded systems, and software through personal projects and trial and error to see how things work.
