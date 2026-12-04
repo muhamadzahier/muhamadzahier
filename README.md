@@ -1,36 +1,35 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=757575&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Muhamad+Zahier!+%F0%9F%91%8B;Electronic+Engineering+Undergrad+%40+UniMAP;Embedded+C+%7C+Digital+Electronics+%7C+Robotics;Building+Software+%26+Hardware+Solutions" alt="Typing SVG" />
+  <img src="./banner.svg" width="100%" alt="Header Banner" />
 </div>
 
-### 🚀 About Me
-- 🎓 Pursuing a **Bachelor of Electronic Engineering (Hons)** at **Universiti Malaysia Perlis (UniMAP)**
-- ⚡ Focused on **low-level embedded coding**, **digital electronics**, and **hardware-software integration**
-- 🤖 Experience programming humanoid & autonomous robots using **ROS, C++, Python, and OpenCV**
-- 🛠️ Building custom web systems, RAG pipelines, and embedded mathematical libraries under **KoTag**
+<br />
+
+**Assalammualaikum, Hi, I'm Muhamad Zahier**  
+**こんにちは。わたしはざひるです。**
+
+I build and experiment with hardware, embedded systems, and software—some of it just to see how things work, and some as paid client work.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### Focus & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,ros,opencv,arduino,raspberrypi,linux,git,github,js,html,css" alt="Tech Stack" />
-</p>
+**Electronics & Embedded**  
+<img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=8FDE5E" alt="C" />
+<img src="https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=8FDE5E" alt="C++" />
+<img src="https://img.shields.io/badge/ESP32-111111?style=for-the-badge&logo=espressif&logoColor=FFFFED" alt="ESP32" />
+<img src="https://img.shields.io/badge/Arduino-111111?style=for-the-badge&logo=arduino&logoColor=8FDE5E" alt="Arduino" />
+<img src="https://img.shields.io/badge/Raspberry_Pi-111111?style=for-the-badge&logo=raspberrypi&logoColor=FFFFED" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/ROS-111111?style=for-the-badge&logo=ros&logoColor=8FDE5E" alt="ROS" />
 
----
+**Machine Learning & Vision**  
+<img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=8FDE5E" alt="Python" />
+<img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=FFFFED" alt="PyTorch" />
+<img src="https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=8FDE5E" alt="OpenCV" />
+<img src="https://img.shields.io/badge/llama.cpp-111111?style=for-the-badge&logo=cplusplus&logoColor=FFFFED" alt="llama.cpp" />
 
-### 📌 Featured Highlights
-- **Embedded DSP & Control on ESP32:** Zero-dependency C header library for computing Laplace transformations and Fourier series on microcontrollers.
-- **Robotics & Autonomy:** Humanoid robot actuator control, OpenCV vision pipelines, and space robotics simulation (Kibo-RPC).
-- **AI & Full-Stack Systems:** Local RAG document-to-mindmap generator (Qwen-based), similarity detection engines, and internal web infrastructure.
-
----
-
-### 📊 GitHub Activity & Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=muhamadzahier&background=757575&border=757575&stroke=E0E0E0&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F5F5F5&sideLabels=F5F5F5&dates=E0E0E0" alt="GitHub Streak" />
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=muhamadzahier&color=757575&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</p>
+**Web, Systems & Dev**  
+<img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=8FDE5E" alt="Linux" />
+<img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=FFFFED" alt="JavaScript" />
+<img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=8FDE5E" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=FFFFED" alt="CSS3" />
+<img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=8FDE5E" alt="Git" />
