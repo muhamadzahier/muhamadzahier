@@ -36,6 +36,7 @@ I build and experiment with hardware, embedded systems, and software through per
 <img src="https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=8FDE5E" alt="PyTorch" />
 <img src="https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=FFFFED" alt="OpenCV" />
 <img src="https://img.shields.io/badge/llama.cpp-111111?style=for-the-badge&logo=cplusplus&logoColor=8FDE5E" alt="llama.cpp" />
+<img src="https://img.shields.io/badge/ONNX-111111?style=for-the-badge&logo=onnx&logoColor=FFFFED" alt="ONNX" />
 
 **Web and Mobile Development**  
 <img src="https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=8FDE5E" alt="React" />
@@ -51,3 +52,12 @@ I build and experiment with hardware, embedded systems, and software through per
 <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=8FDE5E" alt="Linux" />
 <img src="https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=FFFFED" alt="Docker" />
 <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=8FDE5E" alt="Git" />
+
+### Featured Projects
+
+- **[RF Modulation Classifier (`rf-mod-moe`)](https://github.com/muhamadzahier/rf-mod-moe)** — [Live Demo](https://muhamadzahier.github.io/rf-mod-moe/)  
+  Browser-based RF modulation classifier combining digital receiver DSP features, 1D RoPE attention, and a Sparse MoE transformer (0.402 MB static INT8 ONNX, no backend).
+- **[Fab Chamber Drift & Yield Predictor (`fab-drift-yield-predictor`)](https://github.com/muhamadzahier/fab-drift-yield-predictor)** — [Live Demo](https://muhamadzahier.github.io/fab-drift-yield-predictor/)  
+  Virtual metrology and chamber drift early-warning model (`FabDriftMoE`, 0.409 MB static INT8 ONNX) predicting pass/fail risk and anomaly scores locally in the browser.
+- **[Wafer Defect Detector (`wafer-detector`)](https://github.com/muhamadzahier/wafer-detector)** — [Live Demo](https://muhamadzahier.github.io/wafer-detector/)  
+  Semiconductor wafer map defect detector running quantized INT8 ONNX `WaferMoEFormer` models locally in the browser with custom drawing and MixedWM38 real validation samples.
